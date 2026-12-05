@@ -5,7 +5,7 @@
 **A free, ad-free Spotify-style music player for Android.**  
 Stream and download any song. Listen offline. No account needed.
 
-[![Version](https://img.shields.io/badge/version-1.6-1DB954?style=flat-square)](https://github.com/rejaul123/RAFVIA/releases/latest)
+[![Version](https://img.shields.io/badge/version-1.7-1DB954?style=flat-square)](https://github.com/rejaul123/RAFVIA/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/rejaul123/RAFVIA/total?style=flat-square&color=1DB954)](https://github.com/rejaul123/RAFVIA/releases)
 [![Android](https://img.shields.io/badge/Android-7.0%2B%20(minSdk%2024)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/rejaul123/RAFVIA/releases/latest)
 [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
@@ -15,7 +15,7 @@ Stream and download any song. Listen offline. No account needed.
 <br/>
 
 <a href="https://github.com/rejaul123/RAFVIA/releases/latest/download/RAFVIA.apk">
-  <img src="https://img.shields.io/badge/Download%20APK-v1.6%20•%2018%20MB-1DB954?style=for-the-badge&logo=android&logoColor=white" alt="Download RAFVIA APK" />
+  <img src="https://img.shields.io/badge/Download%20APK-v1.7%20•%2018%20MB-1DB954?style=for-the-badge&logo=android&logoColor=white" alt="Download RAFVIA APK" />
 </a>
 
 <br/>
@@ -63,6 +63,9 @@ Stream and download any song. Listen offline. No account needed.
 Requires **Android 7.0** or newer (API 24+).
 
 ## 📝 Changelog
+
+### v1.7
+- Bottom navigation bar now shows correctly on every phone (Samsung S23 and others) — adapts automatically to each phone's screen and navigation bar
 
 ### v1.6
 - Downloads now work for any song, using a more reliable method
