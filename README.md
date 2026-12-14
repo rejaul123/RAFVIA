@@ -5,7 +5,7 @@
 **A free, ad-free Spotify-style music player for Android.**  
 Stream and download any song. Listen offline. No account needed.
 
-[![Version](https://img.shields.io/badge/version-1.7-1DB954?style=flat-square)](https://github.com/rejaul123/RAFVIA/releases/latest)
+[![Version](https://img.shields.io/badge/version-1.8-1DB954?style=flat-square)](https://github.com/rejaul123/RAFVIA/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/rejaul123/RAFVIA/total?style=flat-square&color=1DB954)](https://github.com/rejaul123/RAFVIA/releases)
 [![Android](https://img.shields.io/badge/Android-7.0%2B%20(minSdk%2024)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/rejaul123/RAFVIA/releases/latest)
 [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
@@ -15,7 +15,7 @@ Stream and download any song. Listen offline. No account needed.
 <br/>
 
 <a href="https://github.com/rejaul123/RAFVIA/releases/latest/download/RAFVIA.apk">
-  <img src="https://img.shields.io/badge/Download%20APK-v1.7%20•%2018%20MB-1DB954?style=for-the-badge&logo=android&logoColor=white" alt="Download RAFVIA APK" />
+  <img src="https://img.shields.io/badge/Download%20APK-v1.8%20•%2019%20MB-1DB954?style=for-the-badge&logo=android&logoColor=white" alt="Download RAFVIA APK" />
 </a>
 
 <br/>
@@ -37,6 +37,10 @@ Stream and download any song. Listen offline. No account needed.
 - **Fast start** — songs begin quickly, with smarter buffering on everyday phones
 - **Smooth on low-end devices** — lighter image loading and buffers so RAFVIA stays responsive
 - **Smart Shuffle** — mix your queue without the usual repeats
+- **Suggested for you** — related songs on the Home screen, based on what you listen to
+- **Endless autoplay** — when your queue ends, related songs keep playing
+- **Playback speed** — 0.5x to 2x, for every song
+- **In-app updates** — RAFVIA tells you when a new version is out and installs it for you
 - **Lyrics** — follow along while a track is playing
 - **Home-screen widget** — control playback without opening the app
 - **No account, no ads** — install and listen. Nothing to sign up for.
@@ -60,9 +64,17 @@ Stream and download any song. Listen offline. No account needed.
 
 **v1.3 and later:** you can install this APK directly over the previous version.
 
+**From v1.8 on:** updates come inside the app. RAFVIA checks for a new version when you open it and shows an **Update** button. You can also check any time in **Settings → About** (tap the text). If you have v1.7 or older, install v1.8 from this page once.
+
 Requires **Android 7.0** or newer (API 24+).
 
 ## 📝 Changelog
+
+### v1.8
+- Playback speed now works for every song, including YouTube songs, and it stays the same after you restart the app
+- New **Suggested for you** row on Home, above **Recently played**, based on the songs you play. It updates as you listen
+- Endless autoplay: when your queue ends, related songs keep playing one after another
+- In-app updates: RAFVIA checks for new versions and installs them for you. Tap the text in **Settings → About** to check now
 
 ### v1.7
 - Bottom navigation bar now shows correctly on every phone (Samsung S23 and others) — adapts automatically to each phone's screen and navigation bar
