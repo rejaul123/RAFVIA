@@ -5,7 +5,7 @@
 **A free, ad-free Spotify-style music player for Android.**  
 Stream and download any song. Listen offline. No account needed.
 
-[![Version](https://img.shields.io/badge/version-1.8-1DB954?style=flat-square)](https://github.com/rejaul123/RAFVIA/releases/latest)
+[![Version](https://img.shields.io/badge/version-1.9-1DB954?style=flat-square)](https://github.com/rejaul123/RAFVIA/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/rejaul123/RAFVIA/total?style=flat-square&color=1DB954)](https://github.com/rejaul123/RAFVIA/releases)
 [![Android](https://img.shields.io/badge/Android-7.0%2B%20(minSdk%2024)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/rejaul123/RAFVIA/releases/latest)
 [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
@@ -15,7 +15,7 @@ Stream and download any song. Listen offline. No account needed.
 <br/>
 
 <a href="https://github.com/rejaul123/RAFVIA/releases/latest/download/RAFVIA.apk">
-  <img src="https://img.shields.io/badge/Download%20APK-v1.8%20•%2019%20MB-1DB954?style=for-the-badge&logo=android&logoColor=white" alt="Download RAFVIA APK" />
+  <img src="https://img.shields.io/badge/Download%20APK-v1.9%20•%2019%20MB-1DB954?style=for-the-badge&logo=android&logoColor=white" alt="Download RAFVIA APK" />
 </a>
 
 <br/>
@@ -40,6 +40,7 @@ Stream and download any song. Listen offline. No account needed.
 - **Suggested for you** — related songs on the Home screen, based on what you listen to
 - **Endless autoplay** — when your queue ends, related songs keep playing
 - **Playback speed** — 0.5x to 2x, for every song
+- **Public playlists** — share your playlists so anyone can find them in Search, and save other people's playlists to your library
 - **In-app updates** — RAFVIA tells you when a new version is out and installs it for you
 - **Lyrics** — follow along while a track is playing
 - **Home-screen widget** — control playback without opening the app
@@ -69,6 +70,13 @@ Stream and download any song. Listen offline. No account needed.
 Requires **Android 7.0** or newer (API 24+).
 
 ## 📝 Changelog
+
+### v1.9
+- **Public playlists:** open one of your playlists, tap **⋮** and choose **Share publicly**. Type your creator name once. Anyone can now find it in **Search** by its name or your name
+- Change your songs and tap **⋮ → Update public playlist** to update it, or **Stop sharing** to make it private again
+- Public playlists show up in Search results and in **Popular playlists** on Home. Open one to play all or any song, and tap **⋮ → Save to Your Library** to keep a copy
+- **Report playlist** in the **⋮** menu. Playlists reported by 3 people are hidden automatically. Bad words in names are blocked
+- No login and no personal data. Only the playlist name, your creator name and the song list are shared
 
 ### v1.8
 - Playback speed now works for every song, including YouTube songs, and it stays the same after you restart the app
