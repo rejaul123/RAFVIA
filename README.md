@@ -5,7 +5,7 @@
 **A free, ad-free Spotify-style music player for Android.**  
 Stream and download any song. Listen offline. No account needed.
 
-[![Version](https://img.shields.io/badge/version-2.0-1DB954?style=flat-square)](https://github.com/rejaul123/RAFVIA/releases/latest)
+[![Version](https://img.shields.io/badge/version-2.1-1DB954?style=flat-square)](https://github.com/rejaul123/RAFVIA/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/rejaul123/RAFVIA/total?style=flat-square&color=1DB954)](https://github.com/rejaul123/RAFVIA/releases)
 [![Android](https://img.shields.io/badge/Android-7.0%2B%20(minSdk%2024)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/rejaul123/RAFVIA/releases/latest)
 [![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
@@ -15,7 +15,7 @@ Stream and download any song. Listen offline. No account needed.
 <br/>
 
 <a href="https://github.com/rejaul123/RAFVIA/releases/latest/download/RAFVIA.apk">
-  <img src="https://img.shields.io/badge/Download%20APK-v2.0%20•%2018%20MB-1DB954?style=for-the-badge&logo=android&logoColor=white" alt="Download RAFVIA APK" />
+  <img src="https://img.shields.io/badge/Download%20APK-v2.1%20•%2018%20MB-1DB954?style=for-the-badge&logo=android&logoColor=white" alt="Download RAFVIA APK" />
 </a>
 
 <br/>
@@ -78,6 +78,10 @@ Stream and download any song. Listen offline. No account needed.
 Requires **Android 7.0** or newer (API 24+).
 
 ## 📝 Changelog
+
+### v2.1
+- **Mood & genre tiles now show top songs**, prioritizing English, Bangla, Hindi and Urdu
+- The **Trending** and **YouTube** tiles under Start browsing also open a top-songs list with the same language mix
 
 ### v2.0
 - **Smoother performance:** release optimization (`debuggable=false`), Media3 audio disk cache (up to 192 MB, 64 MB on low-RAM phones), and automatic preloading of the next queued track. Clear cache anytime in **Settings → About**
